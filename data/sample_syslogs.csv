@@ -1,0 +1,26 @@
+timestamp,device,severity,message,fault_type
+2024-03-15 02:14:33,SW-Floor3,CRITICAL,%LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1 changed state to down,Hardware Failure
+2024-03-15 02:14:34,SW-Floor3,CRITICAL,%LINK-3-UPDOWN: Interface GigabitEthernet0/1 changed state to down,Hardware Failure
+2024-03-15 02:14:35,Router-Agg-B,ERROR,%OSPF-5-ADJCHG: Process 1 Nbr 10.0.0.5 on GigabitEthernet0/1 from FULL to DOWN,Config Error
+2024-03-15 03:22:11,Router-Core-1,ALERT,%QOS-3-POLICER_DROP: Policy-map HQ exceeded 1Gbps packets dropped on GigabitEthernet0/0,Congestion
+2024-03-15 03:22:12,Router-Core-1,ALERT,%CPU-5-UTILIZATION: CPU utilization exceeded threshold 91% for 60 seconds,Congestion
+2024-03-15 03:22:13,Router-Core-1,WARNING,%SYS-4-CONFIG_RESOLVE_FAILURE: failed to determine memory utilization,Congestion
+2024-03-15 04:05:07,Router-Agg-C,CRITICAL,%BGP-5-ADJCHANGE: neighbor 10.0.0.2 Down BGP Notification sent error/subcode 4/0 Hold Timer Expired,Config Error
+2024-03-15 04:05:08,Router-Agg-C,CRITICAL,%BGP-3-NOTIFICATION: sent to neighbor 10.0.0.2 4/0 (hold time expired),Config Error
+2024-03-15 04:05:09,SW-Floor5,ERROR,%LINK-3-UPDOWN: Interface GigabitEthernet0/0 changed state to down,Link Down
+2024-03-15 05:18:44,SW-Floor2,WARNING,%HARDWARE-3-TRANSCEIVER_REMOVED: transceiver removed from GigabitEthernet0/2,Hardware Failure
+2024-03-15 05:18:45,SW-Floor2,CRITICAL,%LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/2 changed state to down,Hardware Failure
+2024-03-15 06:33:01,Router-Core-2,WARNING,%SYS-4-LOMEM: Available memory 15% of total memory,Congestion
+2024-03-15 07:11:22,Router-Agg-A,ERROR,%OSPF-5-ADJCHG: Process 1 Nbr 10.1.0.3 from FULL to DOWN Neighbor Down,Config Error
+2024-03-15 08:44:55,SW-Floor7,ERROR,%LINK-3-UPDOWN: Interface GigabitEthernet0/0 changed state to down,Link Down
+2024-03-15 09:02:33,Router-Core-1,WARNING,%QOS-3-POLICER_DROP: Policy-map exceeded 800Mbps tail drop active,Congestion
+2024-03-15 10:15:19,SW-Floor4,CRITICAL,%SFP-3-REMOVE: SFP module removed Transceiver failed on GigabitEthernet0/3,Hardware Failure
+2024-03-15 11:30:02,Router-Agg-D,CRITICAL,%BGP-5-ADJCHANGE: neighbor 192.168.1.1 Down Hold Timer Expired,Config Error
+2024-03-15 12:01:55,SW-Floor6,ERROR,%LINK-3-UPDOWN: Interface GigabitEthernet0/1 changed state to down,Link Down
+2024-03-15 13:22:14,GW-Internet,WARNING,%CPU-5-UTILIZATION: CPU utilization 93% exceeded threshold,Congestion
+2024-03-15 14:08:39,SW-Floor1,CRITICAL,%LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/4 changed state to down,Hardware Failure
+2024-03-15 15:17:03,Router-Core-2,ERROR,%QOS-3-POLICER_DROP: Policy-map BW-LIMIT exceeded 1Gbps packets dropped,Congestion
+2024-03-15 16:44:21,Router-Agg-B,CRITICAL,%BGP-5-ADJCHANGE: neighbor 10.2.0.1 Down BGP Notification sent 4/0,Config Error
+2024-03-15 17:55:11,SW-Floor8,ERROR,%LINK-3-UPDOWN: Interface GigabitEthernet0/0 changed state to down,Link Down
+2024-03-15 18:03:47,SW-Floor3,WARNING,%HARDWARE-3-OPTICAL_SIGNAL: Optical signal lost on GigabitEthernet0/2,Hardware Failure
+2024-03-15 19:22:31,Router-Agg-C,ERROR,%OSPF-5-ADJCHG: Process 2 Nbr 10.0.1.7 from FULL to DOWN,Config Error

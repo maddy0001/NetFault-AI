@@ -1,0 +1,7 @@
+Host,cpu_util,mem_util,if_util,pkt_loss_pct,rtt_ms,dc_voltage_v,sfp_rx_dbm
+KARAIKAL-BHQ,91.2,88.5,0.0,94.3,1654.0,11.2,-8.0
+PONDICHERRY-DHQ,35.0,48.0,42.0,0.2,1.4,48.0,-7.8
+ARIANKUPPAM-BHQ,24.0,37.0,28.0,0.0,0.9,48.0,-8.1
+VILLIANUR1-BHQ,22.0,35.0,30.0,0.0,0.8,48.0,-7.9
+VILLIANUR2-BHQ,23.0,36.0,29.0,0.1,0.9,48.0,-8.0
+PUDUCHERRY-SHQ,45.0,62.0,55.0,0.1,2.1,48.0,-8.0

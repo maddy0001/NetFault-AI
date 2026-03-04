@@ -1,0 +1,8 @@
+hostname,cpu,memory,bandwidth_util,packet_loss,latency_ms,voltage,optical_power_dbm
+SHQ-PUDUCHERRY,52.1,64.3,78.2,0.4,3.2,48.0,-8.0
+DHQ-KARAIKAL,35.0,48.0,42.0,0.1,1.5,48.0,-7.8
+DHQ-PONDICHERRY,62.4,71.2,88.4,4.2,18.6,48.0,-8.0
+BHQ-KARAIKAL,24.0,37.0,32.0,0.1,1.0,48.0,-7.5
+BHQ-ARIANKUPPAM,25.0,38.0,31.0,0.0,1.1,48.0,-8.1
+BHQ-VILLIANUR-1,91.2,93.8,99.1,28.3,450.2,48.0,-8.0
+BHQ-VILLIANUR-2,24.0,37.0,35.0,0.2,1.2,48.0,-8.0

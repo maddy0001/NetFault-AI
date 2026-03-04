@@ -1,0 +1,26 @@
+{
+  "id2label": {
+    "0": "Voltage Issue",
+    "1": "Hardware Defect",
+    "2": "Traffic Congestion",
+    "3": "Latency Degradation",
+    "4": "Connection Issue",
+    "5": "Legacy Device Bottleneck"
+  },
+  "label2id": {
+    "Voltage Issue": 0,
+    "Hardware Defect": 1,
+    "Traffic Congestion": 2,
+    "Latency Degradation": 3,
+    "Connection Issue": 4,
+    "Legacy Device Bottleneck": 5
+  },
+  "fault_types": [
+    "Voltage Issue",
+    "Hardware Defect",
+    "Traffic Congestion",
+    "Latency Degradation",
+    "Connection Issue",
+    "Legacy Device Bottleneck"
+  ]
+}

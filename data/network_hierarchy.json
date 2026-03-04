@@ -1,0 +1,955 @@
+{
+  "shq": {
+    "NODE_NAME": "SHQ-PUDUCHERRY",
+    "TYPE": "shq",
+    "LAYER": 1,
+    "STATE": "PUDUCHERRY",
+    "LATITUDE": 11.6702006725,
+    "LONGITUDE": 79.7580872625
+  },
+  "dhqs": [
+    {
+      "NODE_NAME": "DHQ-KARAIKAL",
+      "TYPE": "dhq",
+      "LAYER": 2,
+      "DISTRICT": "KARAIKAL",
+      "LATITUDE": 10.91299069,
+      "LONGITUDE": 79.84756205
+    },
+    {
+      "NODE_NAME": "DHQ-PONDICHERRY",
+      "TYPE": "dhq",
+      "LAYER": 2,
+      "DISTRICT": "PONDICHERRY",
+      "LATITUDE": 11.922604,
+      "LONGITUDE": 79.72826233333333
+    }
+  ],
+  "bhqs": [
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "OLT_NAME": "KARAIKAL",
+      "OLT_LOCATION": "BSNL EXCHANGE OF KARAIKAL",
+      "LATITUDE": 10.91299069,
+      "LONGITUDE": 79.84756205
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PONDICHERRY",
+      "OLT_NAME": "ARIANKUPPAM",
+      "OLT_LOCATION": "BSNL EXCHANGE THAVALAKUPPAM",
+      "LATITUDE": 11.862479,
+      "LONGITUDE": 79.791688
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PONDICHERRY",
+      "OLT_NAME": "VILLIANUR",
+      "OLT_LOCATION": "KODATHUR, BSNL EXCHANGE",
+      "LATITUDE": 11.992917,
+      "LONGITUDE": 79.639916
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PONDICHERRY",
+      "OLT_NAME": "VILLIANUR",
+      "OLT_LOCATION": "VILLIANUR BSNL EXCHANGE",
+      "LATITUDE": 11.912416,
+      "LONGITUDE": 79.753183
+    }
+  ],
+  "gps": [
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Ambagarathur",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.956919,
+      "LONGITUDE": 79.727053
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Edatheru",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.872789,
+      "LONGITUDE": 79.834412
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "KARAIKAL BLOCK OFFICE",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.938384,
+      "LONGITUDE": 79.78099
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Karukkankudy",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.892621,
+      "LONGITUDE": 79.806287
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Keezhaiyur",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.9593,
+      "LONGITUDE": 79.825404
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Keezhamanai",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.962246,
+      "LONGITUDE": 79.825404
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Kottucherry(East)",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.972892,
+      "LONGITUDE": 79.771857
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Kottucherry(West)",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.969271,
+      "LONGITUDE": 79.777302
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Kurumbagaram",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.971932,
+      "LONGITUDE": 79.777014
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Melakasakudy",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.943329,
+      "LONGITUDE": 79.740678
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Nadungadu",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.889569,
+      "LONGITUDE": 79.82596
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Nallambal",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.893167,
+      "LONGITUDE": 79.812854
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Neravy(East)",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.923513,
+      "LONGITUDE": 79.786406
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Neravy(West)",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.971938,
+      "LONGITUDE": 79.777027
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Pettai",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.990593,
+      "LONGITUDE": 79.828537
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Ponbethy",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.927173,
+      "LONGITUDE": 79.769
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Poovam",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.937846,
+      "LONGITUDE": 79.744891
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Sellur",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.927113,
+      "LONGITUDE": 79.785756
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Sethur",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.877107,
+      "LONGITUDE": 79.832794
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Surakkudy",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.863314,
+      "LONGITUDE": 79.829716
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "T.R. Pattinam(North)",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.926551,
+      "LONGITUDE": 79.792437
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "T.R. Pattinam(South)",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.98282,
+      "LONGITUDE": 79.82749
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Thirunallar(North)",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.835765,
+      "LONGITUDE": 79.833133
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Thirunallar(South)",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.978803,
+      "LONGITUDE": 79.825136
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Thiruvettakudy",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.912187,
+      "LONGITUDE": 79.78199
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Vanjoor",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.912991,
+      "LONGITUDE": 79.847562
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Varichikudy",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.970409,
+      "LONGITUDE": 79.770479
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "KARAIKAL",
+      "BLOCK": "Karaikal",
+      "GP_NAME": "Vizhidiyur",
+      "BHQ": "KARAIKAL",
+      "LATITUDE": 10.969123,
+      "LONGITUDE": 79.825335
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Abishegapakkam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.861603,
+      "LONGITUDE": 79.779786
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Andiyarpalayam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.862139,
+      "LONGITUDE": 79.792167
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Ariankuppam(East)",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.897138,
+      "LONGITUDE": 79.80497
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Ariankuppam(West)",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.895809,
+      "LONGITUDE": 79.804538
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "ARIYANKUPPAM BLOCK OFFICE",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.806678,
+      "LONGITUDE": 79.744111
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Bahour(East)",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.80568,
+      "LONGITUDE": 79.742669
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Bahour(West)",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.866697,
+      "LONGITUDE": 79.71279
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Embalam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.881155,
+      "LONGITUDE": 79.629477
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Eripakkam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.895439,
+      "LONGITUDE": 79.81162
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Kakkayanthope",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.857881,
+      "LONGITUDE": 79.64416
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Karayamputhur",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.820567,
+      "LONGITUDE": 79.648267
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Kariamanickam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.873217,
+      "LONGITUDE": 79.628515
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Karikalampakkam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.864839,
+      "LONGITUDE": 79.748646
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Kirumampakkam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.818951,
+      "LONGITUDE": 79.786155
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Korkadu",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.869651,
+      "LONGITUDE": 79.739498
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Krishnavaram",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.826343,
+      "LONGITUDE": 79.752442
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Kudiyeruppupalayam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.800106,
+      "LONGITUDE": 79.729416
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Kuruvinatham",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.869565,
+      "LONGITUDE": 79.606216
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Maducarai East",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.823675,
+      "LONGITUDE": 79.714203
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Maducarai West",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.797857,
+      "LONGITUDE": 79.773404
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Manamedu",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.861037,
+      "LONGITUDE": 79.79633
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Manapet",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.870339,
+      "LONGITUDE": 79.633786
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Manavely",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.815547,
+      "LONGITUDE": 79.792995
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Nallavadu",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.793337,
+      "LONGITUDE": 79.769474
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Nettapakkam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.812178,
+      "LONGITUDE": 79.791407
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Pandasolanallur",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.79649,
+      "LONGITUDE": 79.787452
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Pannithittu",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.830135,
+      "LONGITUDE": 79.751033
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Parikalpattu",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.882298,
+      "LONGITUDE": 79.730504
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Pillayarkuppam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.876576,
+      "LONGITUDE": 79.628829
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Poornankuppam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.79378,
+      "LONGITUDE": 79.731236
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Pudukuppam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.862479,
+      "LONGITUDE": 79.791688
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Seliamedu",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.842814,
+      "LONGITUDE": 79.770873
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Sembiampalayam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.895,
+      "LONGITUDE": 79.817771
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Sooramangalam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.881264,
+      "LONGITUDE": 79.640289
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Soriankuppam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.821249,
+      "LONGITUDE": 79.782281
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Thavalakuppam",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.817898,
+      "LONGITUDE": 79.787852
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Ariyankuppam",
+      "GP_NAME": "Thimmanaickanpalay",
+      "BHQ": "ARIANKUPPAM",
+      "LATITUDE": 11.804452,
+      "LONGITUDE": 79.741967
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Ariyur",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.907616,
+      "LONGITUDE": 79.701719
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Chettipet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.910319,
+      "LONGITUDE": 79.761586
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Kalitheerthalkuppam",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.938131,
+      "LONGITUDE": 79.731015
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Kanuvapet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.912008,
+      "LONGITUDE": 79.754469
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Katterikuppam",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.941152,
+      "LONGITUDE": 79.764729
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Kodathur",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.919763,
+      "LONGITUDE": 79.761751
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Koodapakkam",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.888859,
+      "LONGITUDE": 79.733314
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Koonichampet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.906984,
+      "LONGITUDE": 79.760368
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Kottaimedu",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.955841,
+      "LONGITUDE": 79.712354
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Kurumbapet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.920976,
+      "LONGITUDE": 79.748518
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Madagadipet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.990213,
+      "LONGITUDE": 79.750986
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Manavely",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.893137,
+      "LONGITUDE": 79.697917
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Mangalam",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.891043,
+      "LONGITUDE": 79.751819
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Mannadipet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.950524,
+      "LONGITUDE": 79.725987
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Odiampet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.912649,
+      "LONGITUDE": 79.754435
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Pillayarkuppam",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.992917,
+      "LONGITUDE": 79.639916
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Porayur Agaram",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.925764,
+      "LONGITUDE": 79.629743
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Sandhaipudukuppam",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 12.005633,
+      "LONGITUDE": 79.702476
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Santhamangalam",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.991466,
+      "LONGITUDE": 79.655741
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Sanyasikuppam",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.997909,
+      "LONGITUDE": 79.623857
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Sedurapet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.921819,
+      "LONGITUDE": 79.632183
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Sellipet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 12.013002,
+      "LONGITUDE": 79.675846
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Sivarandagam",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.929972,
+      "LONGITUDE": 79.647836
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Sorapet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.955721,
+      "LONGITUDE": 79.695388
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Sulthanpet",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.960821,
+      "LONGITUDE": 79.661294
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Suthukeni",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.99604,
+      "LONGITUDE": 79.676352
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Thirubuvanai",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.927283,
+      "LONGITUDE": 79.642925
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Thirukanur",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.919643,
+      "LONGITUDE": 79.659258
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Thiruvandarkoil",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.953709,
+      "LONGITUDE": 79.631661
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Thondamanatham",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.924658,
+      "LONGITUDE": 79.631434
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Uruvayar",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.979204,
+      "LONGITUDE": 79.69682
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Vadhanur",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.943988,
+      "LONGITUDE": 79.725182
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "Villianur",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.91616,
+      "LONGITUDE": 79.752809
+    },
+    {
+      "STATE": "PUDUCHERRY",
+      "DISTRICT": "PUDUCHERRY",
+      "BLOCK": "Villianur",
+      "GP_NAME": "VILLIANUR BLOCK OFFICE",
+      "BHQ": "VILLIANUR",
+      "LATITUDE": 11.910631,
+      "LONGITUDE": 79.754684
+    }
+  ]
+}

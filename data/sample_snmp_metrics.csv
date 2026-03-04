@@ -1,0 +1,27 @@
+timestamp,device,device_type,cpu_percent,memory_percent,bandwidth_util_percent,packet_loss_percent,latency_ms,is_anomaly,fault_label
+2024-03-15 02:14:30,GW-Internet,gateway,44.2,59.1,53.7,0.1,2.1,False,Normal
+2024-03-15 02:14:30,Router-Core-1,core_router,36.5,51.2,41.3,0.0,1.2,False,Normal
+2024-03-15 02:14:30,Router-Core-2,core_router,33.1,48.7,38.9,0.0,0.9,False,Normal
+2024-03-15 02:14:30,Router-Agg-A,agg_router,24.3,39.5,29.4,0.0,0.8,False,Normal
+2024-03-15 02:14:30,Router-Agg-B,agg_router,26.1,41.2,31.7,0.0,0.9,False,Normal
+2024-03-15 02:14:30,Router-Agg-C,agg_router,23.8,38.9,28.1,0.0,0.7,False,Normal
+2024-03-15 02:14:30,Router-Agg-D,agg_router,25.4,40.3,30.2,0.0,0.8,False,Normal
+2024-03-15 02:14:30,SW-Floor1,dist_switch,14.2,29.1,19.3,0.0,0.5,False,Normal
+2024-03-15 02:14:30,SW-Floor2,dist_switch,15.7,31.4,21.1,0.0,0.4,False,Normal
+2024-03-15 02:14:30,SW-Floor3,dist_switch,13.9,28.7,18.6,0.0,0.5,False,Normal
+2024-03-15 02:14:30,SW-Floor4,dist_switch,16.2,30.5,20.4,0.0,0.6,False,Normal
+2024-03-15 02:14:30,SW-Floor5,dist_switch,14.8,29.9,19.8,0.0,0.5,False,Normal
+2024-03-15 02:14:30,SW-Floor6,dist_switch,15.3,31.1,20.9,0.0,0.4,False,Normal
+2024-03-15 02:14:30,SW-Floor7,dist_switch,13.6,28.2,18.1,0.0,0.5,False,Normal
+2024-03-15 02:14:30,SW-Floor8,dist_switch,16.8,32.4,22.3,0.0,0.6,False,Normal
+2024-03-15 02:14:33,SW-Floor3,dist_switch,12.1,28.0,0.0,94.5,1850.0,True,Hardware Failure
+2024-03-15 02:14:33,Router-Agg-B,agg_router,31.4,45.7,28.3,12.1,85.3,True,Hardware Failure
+2024-03-15 03:22:11,Router-Core-1,core_router,91.2,78.5,99.8,34.2,420.0,True,Congestion
+2024-03-15 03:22:11,Router-Core-2,core_router,44.1,61.3,55.7,0.8,12.4,False,Normal
+2024-03-15 04:05:07,Router-Agg-C,agg_router,67.3,55.1,8.2,88.9,9999.0,True,Config Error
+2024-03-15 04:05:07,SW-Floor5,dist_switch,14.2,29.3,3.1,74.5,4200.0,True,Config Error
+2024-03-15 04:05:07,SW-Floor6,dist_switch,13.9,28.1,2.8,71.2,3900.0,True,Config Error
+2024-03-15 02:14:30,ONT-301,ont,9.8,19.3,14.7,0.0,0.2,False,Normal
+2024-03-15 02:14:30,ONT-302,ont,10.2,20.1,15.3,0.0,0.2,False,Normal
+2024-03-15 02:14:33,ONT-301,ont,10.1,19.7,0.0,100.0,99999.0,True,Hardware Failure
+2024-03-15 02:14:33,ONT-302,ont,9.9,19.5,0.0,100.0,99999.0,True,Hardware Failure
